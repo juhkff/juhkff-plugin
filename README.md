@@ -15,20 +15,17 @@
 <img src="https://count.getloli.com/@juhkff-plugin?juhkff-plugin&theme=random&padding=7&offset=0&align=top&scale=1&pixelated=0&darkmode=auto" />
 </div>
 
+> [!IMPORTANT]
+> **本项目已迁移为 AstrBot 插件，当前 TRSS-Yunzai 版本已停止维护，不再更新。**
+>
+> 请前往新仓库 [astrbot_plugin_juhkff](https://github.com/juhkff/astrbot_plugin_juhkff) 获取后续更新，安装与配置方法以新仓库 README 为准。
+>
+> 以下文档仅保留作为旧版使用参考。
+
 一个适用于 [TRSS-Yunzai 框架](https://github.com/TimeRainStarSky/Yunzai) 和 [OneBot-v11 标准](https://onebot.dev) 的 **自用** 综合群机器人插件。**除非特意说明，各项配置在锅巴页面保存修改后立即生效，无需重启机器人**
 
 > [!WARNING]
 > 由于为自用插件，所以其它协议适配性未知，喵崽框架适配性未知（没运行过）
-
-> [!NOTE]
-> 最近几个月现实里有点忙，所以时隔数月后终于是堂堂复活.<br>
-> 参考 chatgpt-plugin 大概列了下未来计划
->
-> - [ ] 数据库替代 redis 存储
-> - [ ] 模板化配置请求体，实现灵活配置，避免模型更新导致失效
-> - [ ] 向量化群聊和用户记忆
-> - [ ] 知识库接入
-> - [ ] 可能会有但大概不会有的私聊支持
 
 <!-- <div style="color:red; font-weight:bold;">
 由于群聊接口配置结构发生变动，可能需要重新进行配置
@@ -144,7 +141,7 @@ pnpm install --filter=juhkff-plugin
 
 如果你喜欢这个项目，请不妨点个 Star🌟，这是对开发者最大的动力
 
-**自用插件，不保证问题追踪和改进**
+本仓库已停止维护，问题反馈和贡献请前往 [AstrBot 插件仓库](https://github.com/juhkff/astrbot_plugin_juhkff)。
 
 ## 许可证
 
